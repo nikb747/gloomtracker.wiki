@@ -3,7 +3,7 @@ Welcome to the gloomtracker wiki!
 The goal:
 Replicate the fiddly bits of Gloomhaven into the cloud!
 
-* Example of domain model
+* [[Example of domain model|Domain Model Example]]
 * The Party Sheet
 * The Character Sheets
     * Cragheart
