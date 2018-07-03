@@ -1,1 +1,1 @@
-![Party Sheet](https://gloomtracker.heroku.com/partySheet.JPG)
+![Party Sheet](https://gloomtracker.herokuapp.com/partySheet.JPG)
